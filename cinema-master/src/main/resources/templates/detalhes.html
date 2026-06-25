@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalhes do Filme</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+
+        .dark{
+            background:#222;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Detalhes do Filme</h1>
+
+<button onclick="trocarTema()">
+    Alternar Tema
+</button>
+
+<br><br>
+
+<p>Página de detalhes do filme.</p>
+
+<a href="/">Voltar</a>
+
+<script>
+
+function trocarTema(){
+    document.body.classList.toggle("dark");
+
+    let tema = document.body.classList.contains("dark")
+        ? "dark"
+        : "light";
+
+    document.cookie = "tema=" + tema + ";path=/";
+}
+
+window.onload = function(){
+
+    let cookies = document.cookie.split(";");
+
+    cookies.forEach(function(c){
+
+        if(c.includes("tema=dark")){
+            document.body.classList.add("dark");
+        }
+
+    });
+}
+
+</script>
+
+</body>
+</html>

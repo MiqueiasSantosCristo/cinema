@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Filmes</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<h1>Cadastro de Filmes</h1>
+
+<input type="hidden" id="id">
+
+<label>Título:</label>
+<input type="text" id="titulo">
+
+<label>Gênero:</label>
+<input type="text" id="genero">
+
+<label>Diretor:</label>
+<input type="text" id="diretor">
+
+<button onclick="salvarFilme()">Salvar</button>
+
+<hr>
+
+<h2>Lista de Filmes</h2>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Título</th>
+<th>Gênero</th>
+<th>Diretor</th>
+<th>Ações</th>
+</tr>
+</thead>
+
+<tbody id="tabelaFilmes">
+</tbody>
+
+</table>
+
+<script src="/js/filmes.js"></script>
+
+</body>
+</html>
